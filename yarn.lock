@@ -2842,13 +2842,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:14.14.0":
-  version: 14.14.0
-  resolution: "framer-motion@npm:14.14.0"
+"framer-motion@npm:15.1.0":
+  version: 15.1.0
+  resolution: "framer-motion@npm:15.1.0"
   dependencies:
-    motion-dom: "npm:14.14.0"
-    motion-utils: "npm:14.7.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.1.0"
+    motion-utils: "npm:15.0.4"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -2860,7 +2859,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/405c7ac033bcc308a2444f54526cfc100b2a4373db66ec6d0da5b97c799802490c72a4623d1929a52642470ce6b5c451a1f15806d8bb8c9498a2e5b3d88825e3
+  checksum: 10c0/2d2eb64f4b99ead8f8b225930ada2e30ca0e111c298efc44bced6c72e2a3212d12d50b749d0ad4e69fa464986a3c7ff0aa6f349d8e4418b39357601d4be6b85d
   languageName: node
   linkType: hard
 
@@ -3940,28 +3939,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.14.0":
-  version: 14.14.0
-  resolution: "motion-dom@npm:14.14.0"
+"motion-dom@npm:15.1.0":
+  version: 15.1.0
+  resolution: "motion-dom@npm:15.1.0"
   dependencies:
-    motion-utils: "npm:14.7.0"
-  checksum: 10c0/8a320425f280d2b413bc4da3b161da30d192180e5b367c4379e17eccdb6070089c71ab794267f073ff4dbeea31b75dfdbfd45d44d9888865fc0b0d22d3ec13c5
+    motion-utils: "npm:15.0.4"
+  checksum: 10c0/773c54d3245c0691f177438b827d5a035dedd358aaf90dca9953025731099ff6cb1ea1099c613eab2661e50bc00beda3abea277f267cf32468fa317fb0b01cd2
   languageName: node
   linkType: hard
 
-"motion-utils@npm:14.7.0":
-  version: 14.7.0
-  resolution: "motion-utils@npm:14.7.0"
-  checksum: 10c0/99f4fff3c164998a053ae698f171858735631d4da980d27de67817899a708b2d6ba7246a8fb007b1d883dfd90ee06cfaa1dcfb55abb00511c8e169eb0bd14769
+"motion-utils@npm:15.0.4":
+  version: 15.0.4
+  resolution: "motion-utils@npm:15.0.4"
+  checksum: 10c0/3ba9daf7bef839e496c70d6f8a8770c8358d77056c303eca6dcdc2e4a7450ae4412b3b4ba137d56f0678f71a3685a896def78a7f5cecb1a449d31a442137e607
   languageName: node
   linkType: hard
 
-"motion@npm:^14.0.0":
-  version: 14.14.0
-  resolution: "motion@npm:14.14.0"
+"motion@npm:^15.0.0":
+  version: 15.1.0
+  resolution: "motion@npm:15.1.0"
   dependencies:
-    framer-motion: "npm:14.14.0"
-    tslib: "npm:^2.4.0"
+    framer-motion: "npm:15.1.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -3973,7 +3971,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/1edade40f79b69a1ad187e2023b869a49575c92f25a30cd3781d574e484aea077e0d239cb2243b4b2b72421b13f430f7491ce8d2782a30158b8378308d090322
+  checksum: 10c0/7b6f007877a8089c25fbebb6b564b33ce13857145d9ed95baa98c39281770f1f832d050f42d7a7ce6fb6655ff053f6a57714d2c3a6a8f4c91cd2a35408ae0aa5
   languageName: node
   linkType: hard
 
@@ -4105,7 +4103,7 @@ __metadata:
     globals: "npm:^17.7.0"
     jsdom: "npm:^31.0.0"
     luxon: "npm:^3.0.0"
-    motion: "npm:^14.0.0"
+    motion: "npm:^15.0.0"
     next: "npm:latest"
     react: "npm:latest"
     react-dom: "npm:latest"
