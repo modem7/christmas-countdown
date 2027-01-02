@@ -49,9 +49,7 @@ async function checkPhase(browser, { label, isoDate, expectedText }) {
     if (!EXPECTED_HYDRATION_NOTICE.test(text)) consoleErrors.push(text);
   });
 
-  if (isoDate) {
-    await page.addInitScript(mockDateScript(isoDate));
-  }
+  await page.addInitScript(mockDateScript(isoDate));
 
   await page.goto(BASE_URL, { waitUntil: 'load' });
   await page.waitForTimeout(300);
@@ -73,8 +71,8 @@ async function main() {
   const browser = await chromium.launch();
 
   await checkPhase(browser, {
-    label: 'default view shows the Christmas countdown label',
-    isoDate: null,
+    label: 'before Christmas shows the Christmas countdown label',
+    isoDate: '2026-12-20T10:00:00Z',
     expectedText: 'Time Left Until Christmas',
   });
 
